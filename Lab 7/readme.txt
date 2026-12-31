@@ -1,0 +1,1 @@
+FSPS only works in Ubuntu, so in order to view the jupyter notebook, open Ubuntu and open jupyter notebook there
